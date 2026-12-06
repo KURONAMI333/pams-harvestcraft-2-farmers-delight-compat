@@ -1,4 +1,4 @@
-# Farmer's Delight & Pam's HarvestCraft 2 Compat
+# Pam's HarvestCraft 2 & Farmer's Delight Compat
 
 Lets Farmer's Delight recipes accept Pam's HarvestCraft 2 ingredients and Pam's
 recipes accept Farmer's Delight ingredients, by adding each mod's ingredients
@@ -9,7 +9,7 @@ Requires Farmer's Delight and Pam's HarvestCraft 2 - Food Core on Minecraft
 1.21.1 / NeoForge. Pam's Crops, Trees and Food Extended are optional: with
 only Food Core installed every bridge still loads, and installing the other
 modules adds their ingredients automatically.
-Bugs and questions: comment on the [CurseForge page](https://www.curseforge.com/minecraft/mc-mods/farmers-delight-pams-harvestcraft-2-compat),
+Bugs and questions: comment on the [CurseForge page](https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft-2-farmers-delight-compat),
 or DM [@kuronami333 on X](https://x.com/kuronami333).
 
 ## What it does

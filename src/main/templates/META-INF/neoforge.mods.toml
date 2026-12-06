@@ -1,4 +1,4 @@
-# Farmer's Delight & Pam's HarvestCraft 2 Compat - neoforge.mods.toml
+# Pam's HarvestCraft 2 & Farmer's Delight Compat - neoforge.mods.toml
 modLoader="javafml"
 loaderVersion="${loader_version_range}"
 license="${mod_license}"
@@ -8,7 +8,7 @@ version="${mod_version}"
 displayName="${mod_name}"
 logoFile="logo.png"
 authors="${mod_authors}"
-displayURL="https://www.curseforge.com/minecraft/mc-mods/farmers-delight-pams-harvestcraft-2-compat"
+displayURL="https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft-2-farmers-delight-compat"
 description='''
 ${mod_description}
 '''
