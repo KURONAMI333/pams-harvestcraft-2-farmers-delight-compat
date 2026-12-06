@@ -4,6 +4,50 @@
     {
       "id": "#c:berries",
       "required": false
+    },
+    {
+      "id": "#c:crops/blackberry",
+      "required": false
+    },
+    {
+      "id": "#c:crops/blueberry",
+      "required": false
+    },
+    {
+      "id": "#c:crops/candleberry",
+      "required": false
+    },
+    {
+      "id": "#c:crops/cranberry",
+      "required": false
+    },
+    {
+      "id": "#c:crops/elderberry",
+      "required": false
+    },
+    {
+      "id": "#c:crops/gooseberry",
+      "required": false
+    },
+    {
+      "id": "#c:crops/huckleberry",
+      "required": false
+    },
+    {
+      "id": "#c:crops/juniperberry",
+      "required": false
+    },
+    {
+      "id": "#c:crops/mulberry",
+      "required": false
+    },
+    {
+      "id": "#c:crops/raspberry",
+      "required": false
+    },
+    {
+      "id": "#c:crops/strawberry",
+      "required": false
     }
   ]
 }

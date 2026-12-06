@@ -40,14 +40,31 @@ FORWARD = {
     "foods/raw_pork": ["#c:rawpork", "#c:groundmeats/groundpork"],
     "foods/raw_mutton": ["#c:rawmutton", "#c:groundmeats/groundmutton"],
     # A fried or boiled egg is a cooked egg for FD's bacon and eggs.
-    "foods/cooked_egg": ["#c:friedegg", "#c:boiledegg"],
+    # c:friedegg / c:boiledegg are defined only by Food Extended, but the items
+    # live in Food Core, so list the items too for a Food-Core-only game.
+    "foods/cooked_egg": ["#c:friedegg", "#c:boiledegg",
+                         "pamhc2foodcore:friedeggitem", "pamhc2foodcore:boiledeggitem"],
     "foods/dough": ["#c:dough"],
     "foods/pasta": ["#c:pasta"],
-    "foods/berry": ["#c:berries"],
+    # c:berries is defined only by Food Extended; the berries themselves come
+    # from Crops, so also list Crops' per-berry tags for Core + Crops games.
+    "foods/berry": ["#c:berries",
+                    "#c:crops/blackberry",
+                    "#c:crops/blueberry",
+                    "#c:crops/candleberry",
+                    "#c:crops/cranberry",
+                    "#c:crops/elderberry",
+                    "#c:crops/gooseberry",
+                    "#c:crops/huckleberry",
+                    "#c:crops/juniperberry",
+                    "#c:crops/mulberry",
+                    "#c:crops/raspberry",
+                    "#c:crops/strawberry",
+                    ],
     "foods/vegetable": ["#c:vegetables"],
     "foods/leafy_green": ["#c:leafyvegetables"],
-    # Only Pam's tofu fish item, not #c:rawfish: that tag also holds tropical
-    # fish, which Farmer's Delight deliberately leaves out of safe_raw_fish.
+    # Only Pam's tofu fish item: Pam's #c:rawfish holds just vanilla cod,
+    # salmon and tropical fish, so the tofu fish is the one new ingredient.
     "foods/safe_raw_fish": ["pamhc2foodextended:rawtofishitem"],
     # Bottle-style milks only. FD's c:drinks/milk is the milk bottle, so the
     # bucket (c:milk/milk) stays out; fresh milk and soy milk are substitutes.

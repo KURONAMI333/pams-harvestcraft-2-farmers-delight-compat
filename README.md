@@ -3,7 +3,7 @@
 Lets Farmer's Delight recipes accept Pam's HarvestCraft 2 ingredients and Pam's
 recipes accept Farmer's Delight ingredients, by adding each mod's ingredients
 to the shared `c:` tags the other mod's recipes read. Data-only: 23 tag files,
-no blocks, items or code.
+no blocks or items.
 
 Requires Farmer's Delight and Pam's HarvestCraft 2 - Food Core on Minecraft
 1.21.1 / NeoForge. Pam's Crops, Trees and Food Extended are optional: with
@@ -25,8 +25,8 @@ cabbage, milk bottle, wheat dough, minced beef and fried egg to the tags Pam's
 recipes read.
 
 Every Pam's reference carries `"required": false`, so removing an optional
-Pam's module never breaks tag loading. Full table with the items each bridge
-adds: `STATUS.md`. Regenerate the tag files with `python3 tools/gen_tags.py`
+Pam's module never breaks tag loading. The bridge table lives in
+`tools/gen_tags.py`. Regenerate the tag files with `python3 tools/gen_tags.py`
 (it re-checks every referenced tag and item against the real jars first).
 
 ## Build

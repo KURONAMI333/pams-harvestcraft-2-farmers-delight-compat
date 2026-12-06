@@ -8,6 +8,14 @@
     {
       "id": "#c:boiledegg",
       "required": false
+    },
+    {
+      "id": "pamhc2foodcore:friedeggitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:boiledeggitem",
+      "required": false
     }
   ]
 }
