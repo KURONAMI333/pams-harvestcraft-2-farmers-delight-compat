@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#c:rawchicken",
+      "required": false
+    },
+    {
+      "id": "#c:groundmeats/groundchicken",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#c:friedegg",
+      "required": false
+    },
+    {
+      "id": "#c:boiledegg",
+      "required": false
+    }
+  ]
+}

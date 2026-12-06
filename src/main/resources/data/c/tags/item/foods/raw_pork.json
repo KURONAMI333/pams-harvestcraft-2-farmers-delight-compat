@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#c:rawpork",
+      "required": false
+    },
+    {
+      "id": "#c:groundmeats/groundpork",
+      "required": false
+    }
+  ]
+}

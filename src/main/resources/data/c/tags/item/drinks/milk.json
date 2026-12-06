@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#c:milk/freshmilk",
+      "required": false
+    },
+    {
+      "id": "#c:milk/soymilk",
+      "required": false
+    }
+  ]
+}
